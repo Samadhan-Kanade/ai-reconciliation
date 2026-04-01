@@ -1,0 +1,19 @@
+Submission Notes
+
+1. Brainstorming Thread
+This project was developed by first understanding the reconciliation problem, then creating synthetic platform and bank datasets with intentional mismatch cases such as next-month settlement, duplicate bank entry, refund without original transaction, and rounding-related total difference.
+
+2. Distilled Prompt
+Build a simple payment reconciliation project using Python, pandas, and Streamlit. Generate sample platform and bank CSV files. Compare both datasets and identify missing transactions, next-month settlements, duplicate entries, refunds without matching originals, and reconciliation differences. Show results in terminal and in a Streamlit dashboard.
+
+3. Test Cases Covered
+- Missing transaction in bank
+- Missing transaction in platform
+- Next month settlement
+- Duplicate bank entry
+- Total reconciliation difference
+
+4. What the Project May Get Wrong in Production
+- Real bank files may have more complex settlement rules.
+- Matching may require more than just transaction ID.
+- Time zone, partial settlements, and chargebacks may create additional mismatches.

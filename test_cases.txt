@@ -1,0 +1,14 @@
+Test Case 1: Normal matching transaction
+Expected: Transaction appears in both datasets and is not flagged.
+
+Test Case 2: Settlement in next month
+Expected: TXN004 should appear in next month settlements.
+
+Test Case 3: Duplicate bank transaction
+Expected: TXN014 should appear in duplicate bank entries.
+
+Test Case 4: Refund without original transaction
+Expected: TXN999 should appear in missing in platform.
+
+Test Case 5: Rounding difference
+Expected: Total difference should not be zero because of decimal rounding and extra/exception records.
